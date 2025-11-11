@@ -103,4 +103,14 @@ The system consists of:
 ---
 
 ## 🧠 Project Flow
+Power On → Temperature Read → Relay ON/OFF → Bluetooth Data Transfer → LCD Display → Reflow Complete
+
+---
+
+## 💡 Future Enhancements
+
+- Implement **PID temperature control** for more precision.  
+- Add a **Python GUI** for live temperature graphs.  
+- Save multiple **reflow profiles** for different solder types.  
+- Add **safety cut-off** for overheating.  
 
